@@ -1,1 +1,1 @@
-# med-wizard-releases
+# med-wizx-releases
